@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CYBER-X 2077 | Premium AI Cybernetics & Human Integration</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Experience the next generation of AI-powered cybernetic intelligence that seamlessly connects humans, machines, and artificial consciousness. Explore CYBER-X 2077.">
+  <meta name="keywords" content="cybernetics, artificial intelligence, neural link, quantum computing, biotechnology, cyberpunk startup">
+  <meta name="author" content="Cyber-X Technologies">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CYBER-X 2077 | Premium AI Cybernetics">
+  <meta property="og:description" content="Experience the next generation of AI-powered cybernetic intelligence. Seamlessly connect human minds with machine capabilities.">
+  <meta property="og:image" content="assets/cyber_human.png">
+  
+  <!-- CDNs - Bootstrap 5 & Font Awesome -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- CDNs - AOS (Animate On Scroll) -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Preloader Screen -->
+  <div class="preloader" id="preloader">
+    <div class="loader-container">
+      <div class="loader-console" id="loader-console">
+        Initializing boot sequence...<br>
+      </div>
+      <div class="loader-bar-bg">
+        <div class="loader-bar" id="loader-bar"></div>
+      </div>
+      <div class="loader-percentage" id="loader-percentage">0%</div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress-container">
+    <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Custom Cursor Elements -->
+  <div class="custom-cursor" id="custom-cursor"></div>
+  <div class="custom-cursor-ring" id="custom-cursor-ring"></div>
+
+  <!-- Cyber Grid Background -->
+  <div class="cyber-grid"></div>
+  <div class="cyber-overlay"></div>
+  <div class="glow-highlight" id="glow-highlight"></div>
+  
+  <!-- Interactive Neural Particles Canvas -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Back to Top Button -->
+  <div class="back-to-top" id="back-to-top" title="Return to Grid">
+    <i class="fas fa-chevron-up"></i>
+  </div>
+
+  <!-- SECTION 1: NAVIGATION BAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-cyber sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#hero">
+        <i class="fas fa-project-diagram me-2 glow-text-cyan"></i>CYBER-X
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="fas fa-bars"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" href="#hero">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#features">Features</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#technology">Technology</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#statistics">Statistics</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+        </ul>
+        <div class="d-flex align-items-center gap-3">
+          <a href="#contact" class="btn btn-cyber btn-cyber-secondary py-2 px-3 hovered-trigger">Login</a>
+          <a href="#contact" class="btn btn-cyber btn-cyber-primary py-2 px-3 hovered-trigger">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- SECTION 2: HERO SECTION -->
+  <section id="hero">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- Hero Text Content -->
+        <div class="col-lg-6" data-aos="fade-right" data-aos-duration="1000">
+          <span class="hero-tag"><i class="fas fa-shield-halved me-2"></i>SECURE NEURAL INTEGRATION</span>
+          <h1 class="hero-title" id="typed-headline">THE FUTURE IS NO LONGER HUMAN</h1>
+          <p class="hero-subtitle">
+            Experience the next generation of AI-powered cybernetic intelligence that seamlessly connects humans, machines, and artificial consciousness.
+          </p>
+          <div class="hero-buttons">
+            <a href="#technology" class="btn btn-cyber btn-cyber-primary hovered-trigger">Explore Technology</a>
+            <a href="#contact" class="btn btn-cyber btn-cyber-secondary hovered-trigger"><i class="fas fa-play me-2"></i>Watch Demo</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat-item">
+              <h3>10M+</h3>
+              <p>Devices Connected</p>
+            </div>
+            <div class="hero-stat-item">
+              <h3>150+</h3>
+              <p>Countries</p>
+            </div>
+            <div class="hero-stat-item">
+              <h3>99.9%</h3>
+              <p>Security Accuracy</p>
+            </div>
+          </div>
+        </div>
+        <!-- Hero Hologram Content -->
+        <div class="col-lg-6 text-center" data-aos="fade-left" data-aos-duration="1000">
+          <div class="cyborg-visual-container">
+            <div class="hologram-circle hologram-circle-1"></div>
+            <div class="hologram-circle hologram-circle-2"></div>
+            <div class="hologram-circle hologram-circle-3"></div>
+            <div class="cyborg-head-frame">
+              <img src="assets/cyber_human.png" alt="Cybernetic Human" class="cyborg-image">
+              <div class="cyborg-scan"></div>
+            </div>
+            <!-- Floating Holographic Tags -->
+            <div class="holo-element holo-tag-1"><i class="fas fa-brain me-1"></i> NEURAL CORE: ON</div>
+            <div class="holo-element holo-tag-2"><i class="fas fa-microchip me-1"></i> AI SYNC: 98%</div>
+            <div class="holo-element holo-tag-3"><i class="fas fa-shield-halved me-1"></i> SECURE-LINK</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: FEATURES SECTION -->
+  <section id="features">
+    <div class="container">
+      <div class="text-center">
+        <h2 class="cyber-title" data-aos="fade-up">Next Generation Capabilities</h2>
+      </div>
+      <div class="row g-4 mt-2">
+        <!-- Feature 1 -->
+        <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="glass-card feature-card glow-cyan-hover hovered-trigger">
+            <div class="feature-icon-wrapper">
+              <i class="fas fa-brain"></i>
+            </div>
+            <h3>Neural Interface</h3>
+            <p>Direct brain-to-machine communication, allowing you to control hardware platforms using only focus and thought processes.</p>
+          </div>
+        </div>
+        <!-- Feature 2 -->
+        <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="glass-card feature-card glow-purple-hover hovered-trigger">
+            <div class="feature-icon-wrapper" style="color: var(--accent-purple); border-color: rgba(138, 43, 226, 0.2)">
+              <i class="fas fa-microchip"></i>
+            </div>
+            <h3>AI Intelligence</h3>
+            <p>Self-learning artificial intelligence running locally to predict requirements, adjust enhancements, and optimize biological efficiency.</p>
+          </div>
+        </div>
+        <!-- Feature 3 -->
+        <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="glass-card feature-card glow-pink-hover hovered-trigger">
+            <div class="feature-icon-wrapper" style="color: var(--accent-pink); border-color: rgba(255, 0, 255, 0.2)">
+              <i class="fas fa-shield-halved"></i>
+            </div>
+            <h3>Quantum Security</h3>
+            <p>Military-grade decentralized encrypted systems preventing intrusion or neural hijacking with real-time biometric defense protocols.</p>
+          </div>
+        </div>
+        <!-- Feature 4 -->
+        <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="400">
+          <div class="glass-card feature-card glow-pink-hover hovered-trigger">
+            <div class="feature-icon-wrapper" style="color: var(--accent-pink); border-color: rgba(255, 0, 255, 0.2)">
+              <i class="fas fa-dna"></i>
+            </div>
+            <h3>Bio Enhancement</h3>
+            <p>Advanced cybernetic physical modifications offering muscle acceleration, sensory amplification, and cellular longevity.</p>
+          </div>
+        </div>
+        <!-- Feature 5 -->
+        <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="500">
+          <div class="glass-card feature-card glow-cyan-hover hovered-trigger">
+            <div class="feature-icon-wrapper">
+              <i class="fas fa-cloud-arrow-up"></i>
+            </div>
+            <h3>Cloud Synchronization</h3>
+            <p>Real-time global sync keeping your thoughts, profiles, and configuration back-ups safe and active anywhere in the matrix.</p>
+          </div>
+        </div>
+        <!-- Feature 6 -->
+        <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="600">
+          <div class="glass-card feature-card glow-purple-hover hovered-trigger">
+            <div class="feature-icon-wrapper" style="color: var(--accent-purple); border-color: rgba(138, 43, 226, 0.2)">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <h3>Predictive Analytics</h3>
+            <p>Predictive environmental awareness systems forecasting dynamic changes and scanning safety variables instantly.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: TECHNOLOGY SHOWCASE -->
+  <section id="technology">
+    <div class="container">
+      <div class="text-center">
+        <h2 class="cyber-title" data-aos="fade-up">Powered by Futuristic Technology</h2>
+      </div>
+      <div class="row g-4 mt-2">
+        <!-- Tech 1 -->
+        <div class="col-lg-3 col-sm-6" data-aos="flip-left" data-aos-delay="100">
+          <div class="glass-card tech-card glow-cyan-hover hovered-trigger">
+            <div class="tech-icon"><i class="fas fa-robot"></i></div>
+            <h3>Artificial Intelligence</h3>
+            <p>Self-learning AI models providing real-time cognitive assistance and automatic muscle stabilization.</p>
+            <div class="tech-progress-wrapper">
+              <div class="tech-progress-label">
+                <span>OPTIMIZATION</span>
+                <span>95%</span>
+              </div>
+              <div class="tech-progress-bar-bg">
+                <div class="tech-progress-bar" data-progress="95%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Tech 2 -->
+        <div class="col-lg-3 col-sm-6" data-aos="flip-left" data-aos-delay="200">
+          <div class="glass-card tech-card glow-purple-hover hovered-trigger">
+            <div class="tech-icon" style="background: linear-gradient(135deg, var(--accent-purple), var(--accent-pink)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><i class="fas fa-hand-back-fist"></i></div>
+            <h3>Robotics</h3>
+            <p>Advanced titanium-alloy prosthetics engineered for mechanical torque and lightweight durability.</p>
+            <div class="tech-progress-wrapper">
+              <div class="tech-progress-label">
+                <span>EFFICIENCY</span>
+                <span>88%</span>
+              </div>
+              <div class="tech-progress-bar-bg">
+                <div class="tech-progress-bar" data-progress="88%" style="background: linear-gradient(90deg, var(--accent-purple), var(--accent-pink)); box-shadow: var(--glow-purple);"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Tech 3 -->
+        <div class="col-lg-3 col-sm-6" data-aos="flip-left" data-aos-delay="300">
+          <div class="glass-card tech-card glow-purple-hover hovered-trigger">
+            <div class="tech-icon" style="background: linear-gradient(135deg, var(--accent-purple), var(--accent-cyan)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;"><i class="fas fa-network-wired"></i></div>
+            <h3>Neural Networks</h3>
+            <p>Decentralized sync networks linking cortical nodes directly to processing frameworks.</p>
+            <div class="tech-progress-wrapper">
+              <div class="tech-progress-label">
+                <span>CONNECTIVITY</span>
+                <span>92%</span>
+              </div>
+              <div class="tech-progress-bar-bg">
+                <div class="tech-progress-bar" data-progress="92%" style="background: linear-gradient(90deg, var(--accent-purple), var(--accent-cyan)); box-shadow: var(--glow-purple);"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Tech 4 -->
+        <div class="col-lg-3 col-sm-6" data-aos="flip-left" data-aos-delay="400">
+          <div class="glass-card tech-card glow-cyan-hover hovered-trigger">
+            <div class="tech-icon"><i class="fas fa-atom"></i></div>
+            <h3>Quantum Computing</h3>
+            <p>High-density calculations solving biometric equations and encryption loops instantly.</p>
+            <div class="tech-progress-wrapper">
+              <div class="tech-progress-label">
+                <span>CALCULATION RATIO</span>
+                <span>85%</span>
+              </div>
+              <div class="tech-progress-bar-bg">
+                <div class="tech-progress-bar" data-progress="85%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: ABOUT SECTION -->
+  <section id="about">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- About Left Content & Timeline -->
+        <div class="col-lg-6" data-aos="fade-right">
+          <div class="about-content">
+            <h2 class="cyber-title">About Cyber-X</h2>
+            <p class="mb-4">
+              Cyber-X is a revolutionary AI and cybernetics platform designed to bridge the gap between human intelligence and machine capabilities. Our mission is to create a future where technology enhances human potential while maintaining security, efficiency, and absolute innovation.
+            </p>
+            <p class="mb-5">
+              Through strategic cortical syncing and bio-compatible engineering, we empower enterprises, researchers, and individuals to safely transcend biological limits.
+            </p>
+            
+            <!-- Timeline Animation -->
+            <div class="about-timeline">
+              <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                <div class="timeline-year">2024</div>
+                <div class="timeline-text">
+                  <h4>Genesis Project</h4>
+                  <p>Foundational AI models for nervous system interaction established.</p>
+                </div>
+              </div>
+              <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                <div class="timeline-year">2026</div>
+                <div class="timeline-text">
+                  <h4>Human-Sync Core</h4>
+                  <p>First successful non-invasive motor control cybernetic integration.</p>
+                </div>
+              </div>
+              <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="timeline-year">2028</div>
+                <div class="timeline-text">
+                  <h4>Quantum Grid</h4>
+                  <p>Connecting neural enhancements to global edge quantum databases.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- About Right Graphics -->
+        <div class="col-lg-6" data-aos="fade-left">
+          <div class="about-graphic-container">
+            <div class="about-graphic-ring about-graphic-ring-1"></div>
+            <div class="about-graphic-ring about-graphic-ring-2"></div>
+            <div class="about-graphic-core"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: LIVE STATISTICS -->
+  <section id="statistics">
+    <div class="container">
+      <div class="glass-card stat-container glow-cyan-hover">
+        <div class="row g-4 justify-content-center text-center">
+          <div class="col-md-3 col-sm-6">
+            <div class="stat-counter-card">
+              <div class="counter-number" data-target="10000000">0</div>
+              <div class="counter-label">Devices Connected</div>
+            </div>
+          </div>
+          <div class="col-md-3 col-sm-6">
+            <div class="stat-counter-card">
+              <div class="counter-number" data-target="500">0</div>
+              <div class="counter-label">AI Engineers</div>
+            </div>
+          </div>
+          <div class="col-md-3 col-sm-6">
+            <div class="stat-counter-card">
+              <div class="counter-number" data-target="150">0</div>
+              <div class="counter-label">Countries Served</div>
+            </div>
+          </div>
+          <div class="col-md-3 col-sm-6">
+            <div class="stat-counter-card">
+              <div class="counter-number" data-target="99">0</div>
+              <div class="counter-label">Security Accuracy %</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 7: TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="text-center">
+        <h2 class="cyber-title" data-aos="fade-up">What Industry Leaders Say</h2>
+      </div>
+      
+      <!-- Testimonials Bootstrap Carousel -->
+      <div id="testimonialCarousel" class="carousel slide mt-4" data-bs-ride="carousel" data-aos="fade-up">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner pb-5">
+          <!-- Slide 1 -->
+          <div class="carousel-item active">
+            <div class="row justify-content-center">
+              <div class="col-lg-8">
+                <div class="glass-card testimonial-card glow-cyan-hover">
+                  <div class="testimonial-text">
+                    Cyber-X has completely rewritten the rulebook of human potential. The neural connection is seamless, secure, and incredibly fast. It feels less like using an enhancement and more like natural evolution.
+                  </div>
+                  <div class="testimonial-author">
+                    <div class="testimonial-avatar-wrapper">
+                      <div class="testimonial-avatar d-flex align-items-center justify-content-center bg-dark text-cyan">
+                        <i class="fas fa-user-astronaut fa-lg text-cyan"></i>
+                      </div>
+                    </div>
+                    <div class="testimonial-info">
+                      <h4>Dr. Evelyn Vance</h4>
+                      <p>Chief Cybernetics Officer, Neo-Tokyo Corp</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="carousel-item">
+            <div class="row justify-content-center">
+              <div class="col-lg-8">
+                <div class="glass-card testimonial-card glow-purple-hover">
+                  <div class="testimonial-text">
+                    The speed and accuracy of the Quantum Security layer is unmatched. Our enterprise networks have been completely immune to threats since integration. The AI bio-shielding system is truly ahead of its time.
+                  </div>
+                  <div class="testimonial-author">
+                    <div class="testimonial-avatar-wrapper">
+                      <div class="testimonial-avatar d-flex align-items-center justify-content-center bg-dark text-purple">
+                        <i class="fas fa-user-shield fa-lg" style="color: var(--accent-purple);"></i>
+                      </div>
+                    </div>
+                    <div class="testimonial-info">
+                      <h4>Marcus Kane</h4>
+                      <p>VP of Security, Apex Global</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 3 -->
+          <div class="carousel-item">
+            <div class="row justify-content-center">
+              <div class="col-lg-8">
+                <div class="glass-card testimonial-card glow-pink-hover">
+                  <div class="testimonial-text">
+                    Real-time cloud synchronization combined with bio enhancements allows our operations units to work with 400% efficiency. The dashboard is intuitive, like having a second cortex processing variables.
+                  </div>
+                  <div class="testimonial-author">
+                    <div class="testimonial-avatar-wrapper">
+                      <div class="testimonial-avatar d-flex align-items-center justify-content-center bg-dark text-pink">
+                        <i class="fas fa-user-ninja fa-lg" style="color: var(--accent-pink);"></i>
+                      </div>
+                    </div>
+                    <div class="testimonial-info">
+                      <h4>Commander Sarah Connor</h4>
+                      <p>Director of Operations, Chrono Tech</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true" style="filter: hue-rotate(180deg);"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true" style="filter: hue-rotate(180deg);"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 8: PRICING SECTION -->
+  <section id="pricing">
+    <div class="container">
+      <div class="text-center">
+        <h2 class="cyber-title" data-aos="fade-up">Select Enhancement Plan</h2>
+      </div>
+      <div class="row g-4 mt-2 align-items-stretch">
+        <!-- Plan 1 -->
+        <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="glass-card pricing-card glow-cyan-hover h-100 hovered-trigger">
+            <h3>Starter</h3>
+            <div class="pricing-price">$29<span>/mo</span></div>
+            <p>Perfect for cybernetic hobbyists starting neural linkages.</p>
+            <ul class="pricing-features">
+              <li><i class="fas fa-check"></i> Basic Cortical Uplink</li>
+              <li><i class="fas fa-check"></i> Neural Interface v1.0</li>
+              <li><i class="fas fa-check"></i> 5GB Secured Cloud Sync</li>
+              <li class="disabled"><i class="fas fa-xmark"></i> Predictive Analytics Suite</li>
+              <li class="disabled"><i class="fas fa-xmark"></i> Quantum Defenses</li>
+            </ul>
+            <a href="#contact" class="btn btn-cyber btn-cyber-primary w-100">Initialize Link</a>
+          </div>
+        </div>
+        <!-- Plan 2 (Popular) -->
+        <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="glass-card pricing-card popular-card h-100 hovered-trigger">
+            <div class="pricing-popular-badge">POPULAR</div>
+            <h3 class="glow-text-pink">Professional</h3>
+            <div class="pricing-price">$99<span>/mo</span></div>
+            <p>Our flagship solution for comprehensive physical & mental boost.</p>
+            <ul class="pricing-features">
+              <li><i class="fas fa-check"></i> Human-Sync Neural Link</li>
+              <li><i class="fas fa-check"></i> Neural Interface v2.0</li>
+              <li><i class="fas fa-check"></i> 100GB Secured Cloud Sync</li>
+              <li><i class="fas fa-check"></i> Predictive Environmental Analytics</li>
+              <li class="disabled"><i class="fas fa-xmark"></i> Quantum Defenses</li>
+            </ul>
+            <a href="#contact" class="btn btn-cyber btn-cyber-primary w-100" style="background: linear-gradient(90deg, var(--accent-pink), var(--accent-purple)); border: none; color: white;">Initialize Core</a>
+          </div>
+        </div>
+        <!-- Plan 3 -->
+        <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="glass-card pricing-card glow-cyan-hover h-100 hovered-trigger">
+            <h3>Enterprise</h3>
+            <div class="pricing-price">Custom</div>
+            <p>Full biological-grade customized interfaces for major syndicates.</p>
+            <ul class="pricing-features">
+              <li><i class="fas fa-check"></i> Infinite Neural Core Bandwidth</li>
+              <li><i class="fas fa-check"></i> Custom Bio-Enhancements</li>
+              <li><i class="fas fa-check"></i> Multi-Node Quantum Encryption</li>
+              <li><i class="fas fa-check"></i> Full Predictive HUD Matrix</li>
+              <li><i class="fas fa-check"></i> Dedicated Cybernetics Engineer</li>
+            </ul>
+            <a href="#contact" class="btn btn-cyber btn-cyber-secondary w-100">Contact Syndicate</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 9: FAQ SECTION -->
+  <section id="faq">
+    <div class="container">
+      <div class="text-center">
+        <h2 class="cyber-title" data-aos="fade-up">Frequently Queried Logs</h2>
+      </div>
+      <div class="row justify-content-center mt-2">
+        <div class="col-lg-9" data-aos="fade-up">
+          <div class="accordion faq-accordion" id="faqAccordion">
+            <!-- FAQ 1 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingOne">
+                <button class="accordion-button collapsed hovered-trigger" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                  What is Cyber-X?
+                </button>
+              </h2>
+              <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Cyber-X is an artificial intelligence-assisted cybernetic augmentation framework. It allows users to safely interface organic neural networks (brains) with computing grids, robotic prosthetics, and predictive visual analytics systems using highly advanced non-invasive and micro-implantable technologies.
+                </div>
+              </div>
+            </div>
+            <!-- FAQ 2 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingTwo">
+                <button class="accordion-button collapsed hovered-trigger" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                  How secure is the platform?
+                </button>
+              </h2>
+              <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  We use military-grade quantum cryptosecurity protocol layers. The transmission is fully decentralized across bio-compatible blockchain ledgers. Every sync undergoes zero-knowledge validation to prevent telemetry hacking, interception, or unauthorized neural feedback loops.
+                </div>
+              </div>
+            </div>
+            <!-- FAQ 3 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingThree">
+                <button class="accordion-button collapsed hovered-trigger" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                  Can businesses integrate it?
+                </button>
+              </h2>
+              <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Absolutely. We offer a full developer SDK and raw RESTful / Webhook integrations. The enterprise system supports operations coordination, group synchronization, biometric telemetry tracking, and hardware-accelerated processing across entire corporate teams.
+                </div>
+              </div>
+            </div>
+            <!-- FAQ 4 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingFour">
+                <button class="accordion-button collapsed hovered-trigger" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                  Is AI data protected?
+                </button>
+              </h2>
+              <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Your neural thoughts, motor patterns, and biological profiles belong strictly to you. All local intelligence files run within secure sandboxed chips in your implants. We do not transmit unencrypted raw synapses to cloud servers, keeping your consciousness completely sovereign.
+                </div>
+              </div>
+            </div>
+            <!-- FAQ 5 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingFive">
+                <button class="accordion-button collapsed hovered-trigger" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                  What support is available?
+                </button>
+              </h2>
+              <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Our professional plan contains priority ticket queues with certified technicians. Enterprise customers receive a dedicated 24/7 cybernetics engineer, hardware-swap guarantees, and physical clinic access globally for prompt modifications.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 10: CONTACT SECTION -->
+  <section id="contact">
+    <div class="container">
+      <div class="glass-card contact-wrapper glow-cyan-hover">
+        <div class="row align-items-center">
+          <!-- Contact Info -->
+          <div class="col-lg-5" data-aos="fade-right">
+            <h2 class="cyber-title">Connect Matrix</h2>
+            <p>Establish direct secure lines to Cyber-X headquarters. Enter your network coordinates to request integration files or arrange an upgrade assessment.</p>
+            <ul class="contact-info-list">
+              <li>
+                <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+                <div>
+                  <h5 class="mb-0">Secure Node</h5>
+                  <p class="mb-0">link@cyberx2077.neo</p>
+                </div>
+              </li>
+              <li>
+                <div class="contact-info-icon"><i class="fas fa-location-dot"></i></div>
+                <div>
+                  <h5 class="mb-0">Physical Coordinates</h5>
+                  <p class="mb-0">Sector 7, Neo-Tokyo, Grid Block 102</p>
+                </div>
+              </li>
+              <li>
+                <div class="contact-info-icon"><i class="fas fa-network-wired"></i></div>
+                <div>
+                  <h5 class="mb-0">Comms Relay</h5>
+                  <p class="mb-0">+81 (03) 2077-4321</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <!-- Contact Form -->
+          <div class="col-lg-7" data-aos="fade-left">
+            <form class="contact-form" id="cyberContactForm" novalidate>
+              <div class="form-group">
+                <input type="text" class="form-control hovered-trigger" id="contactName" placeholder=" " required>
+                <label for="contactName">User Signature (Name)</label>
+              </div>
+              <div class="form-group">
+                <input type="email" class="form-control hovered-trigger" id="contactEmail" placeholder=" " required>
+                <label for="contactEmail">Interface Coordinates (Email)</label>
+              </div>
+              <div class="form-group">
+                <input type="text" class="form-control hovered-trigger" id="contactCompany" placeholder=" ">
+                <label for="contactCompany">Corporate Syndicate (Company)</label>
+              </div>
+              <div class="form-group">
+                <textarea class="form-control hovered-trigger" id="contactMessage" rows="4" placeholder=" " required></textarea>
+                <label for="contactMessage">Synaptic Transmission (Message)</label>
+              </div>
+              
+              <!-- Checksum Capture -->
+              <div class="contact-checksum">
+                <div class="d-flex flex-column">
+                  <p class="checksum-title">Cybernetic Checksum Check</p>
+                  <span class="checksum-expr" id="captcha-question">7 + 4</span>
+                </div>
+                <input type="text" class="form-control checksum-input hovered-trigger" id="captcha-answer" placeholder="Result" required>
+              </div>
+              
+              <button type="submit" class="btn btn-cyber btn-cyber-primary w-100 hovered-trigger">
+                <i class="fas fa-paper-plane me-2"></i>Send Transmission
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Notification Toast -->
+  <div class="neon-toast" id="neon-toast">
+    <div class="toast-icon">
+      <i class="fas fa-circle-check"></i>
+    </div>
+    <div class="toast-msg">
+      <h4 id="toast-title">TRANSMISSION SENT</h4>
+      <p id="toast-body">Our tech-priest elements will verify your coordinates shortly.</p>
+    </div>
+  </div>
+
+  <!-- SECTION 11: FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <!-- Logo and info -->
+        <div class="col-lg-4 col-md-6">
+          <a class="footer-logo" href="#hero">CYBER-X</a>
+          <p>Synthesizing human mental capacity with high-throughput cloud artificial intelligence, securing human evolution for 2077 and beyond.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-icon hovered-trigger" title="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" class="social-icon hovered-trigger" title="Discord"><i class="fab fa-discord"></i></a>
+            <a href="#" class="social-icon hovered-trigger" title="Github"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-icon hovered-trigger" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <!-- Quick Links -->
+        <div class="col-lg-3 col-md-6">
+          <h4 class="footer-title">Matrix Nodes</h4>
+          <ul class="footer-links">
+            <li><a href="#hero" class="hovered-trigger">Home Grid</a></li>
+            <li><a href="#features" class="hovered-trigger">System Capabilities</a></li>
+            <li><a href="#technology" class="hovered-trigger">Technological Cores</a></li>
+            <li><a href="#about" class="hovered-trigger">Platform Origins</a></li>
+            <li><a href="#pricing" class="hovered-trigger">Enhancement Plans</a></li>
+          </ul>
+        </div>
+        <!-- Support Links -->
+        <div class="col-lg-2 col-md-6">
+          <h4 class="footer-title">Sovereign Data</h4>
+          <ul class="footer-links">
+            <li><a href="#faq" class="hovered-trigger">FAQ Registry</a></li>
+            <li><a href="#" class="hovered-trigger">Developer SDK</a></li>
+            <li><a href="#" class="hovered-trigger">Security Logs</a></li>
+            <li><a href="#" class="hovered-trigger">Privacy Protocols</a></li>
+            <li><a href="#" class="hovered-trigger">Syndicate Laws</a></li>
+          </ul>
+        </div>
+        <!-- Contacts Info -->
+        <div class="col-lg-3 col-md-6">
+          <h4 class="footer-title">Direct Relays</h4>
+          <ul class="footer-links" style="color: var(--text-muted);">
+            <li class="mb-3"><i class="fas fa-envelope text-cyan me-2"></i> link@cyberx2077.neo</li>
+            <li class="mb-3"><i class="fas fa-location-dot text-cyan me-2"></i> Sector 7, Neo-Tokyo, Grid Block 102</li>
+            <li class="mb-3"><i class="fas fa-phone text-cyan me-2"></i> +81 (03) 2077-4321</li>
+          </ul>
+        </div>
+      </div>
+      <!-- Copyright bottom -->
+      <div class="row footer-bottom text-center">
+        <div class="col-md-6 text-md-start">
+          <p>&copy; 2026 CYBER-X Technologies. All rights reserved in the global grid.</p>
+        </div>
+        <div class="col-md-6 text-md-end mt-2 mt-md-0">
+          <p>System Version: v2.077-Core-Alpha</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CDNs - Bootstrap JS & GSAP Animations -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>
